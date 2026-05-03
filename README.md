@@ -1,2 +1,8 @@
 # ridarabani450-cyber
-Frontend Developer | HTML |CSS | JavaScript 
+# Habit Tracker Website
+A responsive habit tracking website app built using HTML, CSS, javaScript.
+## features
+-add daily habits
+-track progress
+-responsive design
+-user-friendly interface
